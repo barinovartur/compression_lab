@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.pyo
+
+results/compressed/
+results/decompressed/
+results/report.docx
+
+*.egg-info/
+.venv/
+venv/
